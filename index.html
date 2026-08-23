@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Image Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="gallery-container">
+      <h1>Image Gallery</h1>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="people">People</button>
+        <button class="filter-btn" data-filter="abstract">Abstract</button>
+      </div>
+
+      <div class="gallery">
+        <div class="gallery-item" data-category="nature">
+          <img
+            src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=80"
+            alt="Mountain landscape"
+          />
+        </div>
+
+        <div class="gallery-item" data-category="people">
+          <img
+            src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80"
+            alt="Portrait of a person"
+          />
+        </div>
+
+        <div class="gallery-item" data-category="abstract">
+          <img
+            src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=800&q=80"
+            alt="Abstract colorful artwork"
+          />
+        </div>
+
+        <div class="gallery-item" data-category="nature">
+          <img
+            src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80"
+            alt="Forest"
+          />
+        </div>
+
+        <div class="gallery-item" data-category="people">
+          <img
+            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80"
+            alt="Portrait of a woman"
+          />
+        </div>
+
+        <div class="gallery-item" data-category="abstract">
+          <img
+            src="https://images.unsplash.com/photo-1557682250-33bd709cbe85?auto=format&fit=crop&w=800&q=80"
+            alt="Abstract gradient"
+          />
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
